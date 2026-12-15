@@ -1,6 +1,6 @@
 # Nand2Tetris – Building a Computer from Scratch
 
-My journey through the Nand2Tetris course, exploring how computers work from the ground up.
+Journey through the Nand2Tetris course, exploring how computers work from the ground up.
 
 Starting with basic NAND gates, this repository will document my progress in building logic gates, arithmetic circuits, memory systems, processors and eventually a complete computer.
 
